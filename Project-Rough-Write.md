@@ -65,4 +65,5 @@ https://en.wikipedia.org/wiki/Wikiracing
 > * Comment ID
 > * User (FK -> Users)
 > * Race (FK -> Races)
+> * Body
 
