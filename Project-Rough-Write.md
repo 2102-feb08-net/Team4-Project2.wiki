@@ -5,6 +5,9 @@ The objective of WikiRacing is to use the hyperlinks provided in a particular or
 web page and navigate to the desired goal Wikipedia page. The game is designed to either be time based, or
 the least amount of links necessary to get to the page. 
 
+A race consists of a start page every player who plays the race will begin on, and an end page the user is attempting to navigate to. The app tracks the player's navigation and time taken to complete the race. After the user finishes playing the race, their score is added to a leaderboard unique to the race. Races occur asynchronously. Two players may run the same race at completely different dates and times. 
+
+
 
 ***
 
@@ -13,11 +16,9 @@ the least amount of links necessary to get to the page.
 ### Functionality:
 * User Creation
 * User Login (depend on an authentication library?)
-* Browse Users
 * View User Race History/Stats
 * Browse Races
 * Leaderboards
-* Race Creation
 
 
 
@@ -54,8 +55,10 @@ the least amount of links necessary to get to the page.
 ## Stretch Goals
 
 ### Functionality:
+* Browse Users
 * Add Users as Friends
 * Write Comments on Races
+* Race Creation
 
 
 ### Database:
