@@ -1,6 +1,10 @@
 # Wiki Racing
 https://en.wikipedia.org/wiki/Wikiracing 
 
+The objective of WikiRacing is to use the hyperlinks provided in a particular or randomly set Wikipedia.org
+web page and navigate to the desired goal Wikipedia page. The game is designed to either be time based, or
+the least amount of links necessary to get to the page. 
+
 
 ***
 
