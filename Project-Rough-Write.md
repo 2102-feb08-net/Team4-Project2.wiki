@@ -20,6 +20,9 @@ A race consists of a start page every player who plays the race will begin on, a
 * Fixed-Start Race Creation
 * Browse Races
 * Leaderboards
+* Browse Users
+* Add Users as Friends
+* Compare User Stats
 
 
 
@@ -29,7 +32,6 @@ A race consists of a start page every player who plays the race will begin on, a
 > * User ID
 > * Username
 > * Password
-
 
 
 **2. Races**
@@ -50,28 +52,36 @@ A race consists of a start page every player who plays the race will begin on, a
 > * Score
 > * Time Elapsed
 > * Steps Taken
+> * DateTime When Race Was Completed
+
+
+**4. PathStep**
+> * PathStep ID
+> * LeaderboardLine (FK -> LeaderboardLine)
+> * Current Page
+> * Step Number
+> * Time Spent
+
+
+**5. Friends**
+> * Friend ID
+> * User (FK -> Users)
+> * Friend (FK -> Users)
 
 ***
 
 ## Stretch Goals
 
 ### Functionality:
-* Browse Users
-* Add Users as Friends
 * Write Comments on Races
 * Random Race Creation
 * Send Race Challenges To Other Users
-* Compare User Stats
 
 
 ### Database:
 
-**1. Friends**
-> * Friend ID
-> * User (FK -> Users)
-> * Friend (FK -> Users)
 
-**2. Comments**
+**Comments**
 > * Comment ID
 > * User (FK -> Users)
 > * Race (FK -> Races)
