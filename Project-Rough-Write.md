@@ -1,4 +1,4 @@
-# Wiki Racing aa
+# Wiki Racing
 https://en.wikipedia.org/wiki/Wikiracing 
 
 The objective of WikiRacing is to use the hyperlinks provided in a particular or randomly set Wikipedia.org
