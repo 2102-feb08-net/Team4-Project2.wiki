@@ -76,6 +76,7 @@ A race consists of a start page every player who plays the race will begin on, a
 * Write Comments on Races
 * Random Race Creation
 * Send Race Challenges To Other Users
+* Bot protection
 
 
 ### Database:
