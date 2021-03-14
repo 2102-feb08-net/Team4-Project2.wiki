@@ -17,6 +17,7 @@ A race consists of a start page every player who plays the race will begin on, a
 * User Creation
 * User Login (depend on an authentication library?)
 * View User Race History/Stats
+* Fixed-Start Race Creation
 * Browse Races
 * Leaderboards
 
@@ -58,7 +59,9 @@ A race consists of a start page every player who plays the race will begin on, a
 * Browse Users
 * Add Users as Friends
 * Write Comments on Races
-* Race Creation
+* Random Race Creation
+* Send Race Challenges To Other Users
+* Compare User Stats
 
 
 ### Database:
